@@ -1,6 +1,8 @@
 (function () {
   'use strict';
 
+  document.documentElement.classList.add('js');
+
   var navToggle = document.querySelector('.nav-toggle');
   var nav = document.querySelector('.nav-links');
   if (navToggle && nav) {

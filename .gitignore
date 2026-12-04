@@ -1,3 +1,4 @@
 .env
 .env.*
 !.env.example
+/6th sem result.pdf

@@ -2,116 +2,83 @@
 
 A responsive, multi-page portfolio built with plain HTML, CSS, and JavaScript. No build step is required.
 
-## 🌐 Portfolio Features
+## Portfolio Features
 
-- **Home:** Personal introduction and professional highlights.
-- **About Me:** Background and career interests.
-- **Education:** Academic journey and qualifications.
-- **Skills:** Technical and programming skills.
+- **Home:** Personal introduction, academic statistics, Guide & Mentor section with a Bhagavad Gita verse interpretation, and resume cards.
+- **About:** Background and career interests.
+- **Education:** Academic journey and a public copy of the sixth-semester result with personal identifiers redacted.
 - **Experience:** Professional and practical experience.
-- **Projects:** Academic and personal projects.
-- **Certifications:** Courses and certifications.
-- **Professional Connections:** Existing friends' profile photos and LinkedIn links.
+- **Skills:** Technical and programming skills.
+- **Projects:** Project cards and detail pages, including the Neon Highway game banner.
+- **Certificates:** Courses and certifications.
+- **Connections:** Professional connections.
 - **Roadmap:** Future learning goals.
-- **Contact:** Contact form and communication options.
-- **Resume Library:** Multiple resume versions.
+- **My Resumes:** Two independently viewable and downloadable resume PDFs.
+- **Contact:** Contact form with an email-app fallback; server-side delivery is optional.
 
-## 🛠️ Technologies Used
+The shared stylesheet provides the site's compact responsive layout, and the navigation and page interactions use vanilla JavaScript.
+
+## Technologies
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactive functionality |
+| CSS3 | Styling, animation, and responsive design |
+| JavaScript | Navigation and interactive functionality |
 | Supabase Edge Functions | Optional server-side contact email delivery |
-| Git & GitHub | Version control and hosting |
+| Git & GitHub | Version control |
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 MAYANKWEBSITE/
-│
 ├── assets/
+│   └── results/
 ├── backend/
 ├── css/
+│   └── style.css
 ├── database/
 ├── js/
 ├── pages/
 │   └── projects/
-│
-├── index.html
 ├── about.html
-├── education.html
-├── experience.html
-├── skills.html
-├── projects.html
 ├── certifications.html
 ├── contact.html
+├── education.html
+├── experience.html
+├── index.html
+├── projects.html
 ├── roadmap.html
-│
-├── supabase/
-│   └── functions/
-│
-├── README.md
-└── .gitignore
+├── skills.html
+└── README.md
 ```
 
-## 💻 Run Locally
-
-To run this project on your computer:
+## Run Locally
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/mayanksani3412/MAYANKWEBSITE.git
-```
+   ```bash
+   git clone https://github.com/mayanksani3412/MAYANKWEBSITE.git
+   ```
 
-2. Open the project folder:
+2. Open the project folder in Visual Studio Code.
+3. Use the Live Server extension to open `index.html`, or run a local static server from the project root:
 
-```bash
-cd MAYANKWEBSITE
-```
+   ```bash
+   python -m http.server 8000
+   ```
 
-3. Open the folder in Visual Studio Code.
+4. Visit `http://localhost:8000`.
 
-4. Install the Live Server extension.
+## Contact Backend
 
-5. Right-click `index.html` and select **Open with Live Server**.
+The contact form uses the visitor's email app by default. Optional server-side email delivery is implemented in `supabase/functions/contact-message/` and is inactive until a contact endpoint is configured. Keep API keys, service-role keys, passwords, environment files, and private documents out of the public repository. Do not commit unredacted academic records.
 
-Your portfolio website will open in your browser.
-
-## ⚙️ Backend Configuration
-
-The contact form opens the visitor's email app by default. Optional server-side email delivery uses the existing Supabase Edge Function under `supabase/functions/contact-message/`; configure `CONTACT_ENDPOINT` in `backend/config.js` only after deploying and securing that function.
-
-**Security Note:** Never upload private API keys, service-role keys, passwords, or other sensitive credentials to GitHub.
-
-The static portfolio has no visitor accounts, authentication flow, or database access from the browser.
-
-## 🎯 My Technical Interests
-
-- VLSI Design and Semiconductor Technology
-- Digital Electronics
-- Verilog HDL
-- RTL Design and Verification
-- FPGA and Hardware Design
-- Embedded Systems
-- Web Development
-
-## 📌 Featured Projects
-
-Explore my other projects:
+## Featured Projects
 
 - [CHIPVERSE](https://github.com/mayanksani3412/CHIPVERSE)
 - [Parameterized Verilog adder](https://github.com/mayanksani3412/verilog-full-adder-or-n-bit-adder-verilog)
 - [Neon Highway — Car Racing Game](https://github.com/mayanksani3412/Car-Racing-Game)
-
-LinkedIn blocked automated access during preparation, so no additional claims were sourced from it. Project visuals that are not real project screenshots are labeled as illustrations. Planned roadmap items are not presented as completed skills.
-
-## Deploy to Vercel
-
-Import the existing GitHub repository into Vercel and deploy the repository root as a static site. No build command or output directory is required. Assign a stable production domain in **Project Settings → Domains**, and disable **Deployment Protection** for the production deployment if it is enabled. Generate `sitemap.xml` and add its URL to `robots.txt` after the production domain is verified.
-
 
 <p align="center">
   © 2026 Mayank Saini. All Rights Reserved.
