@@ -1,4 +1,5 @@
 # Mayank Saini — VLSI Portfolio
+<img width="1535" height="692" alt="image" src="https://github.com/user-attachments/assets/e3fb2419-60a5-40a7-91c8-dfd7289c676b" />
 
 A responsive, multi-page portfolio built with plain HTML, CSS, and JavaScript. No build step is required.
 
